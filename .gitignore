@@ -1,0 +1,74 @@
+# ----------------------
+# Build Output & Artifacts
+# ----------------------
+# Standard CMake build directories
+build/
+cmake-build-*/
+out/
+
+# Project-specific output directory (configured in CMakeLists.txt)
+bin/
+
+# Visual Studio / MSVC default outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.o
+*.log
+*.tlog
+*.idb
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.map
+*.ipch
+*.aps
+
+# ----------------------
+# IDE & System Files
+# ----------------------
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Generated Solution/Project files (CMake generates these locally)
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# VS Code / JetBrains / Other Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS related
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ----------------------
+# CMake Generated Files
+# ----------------------
+# Files generated if CMake is run in the root (in-source build)
+# It is recommended to build in a subdirectory (e.g., build/), but these catch common mistakes
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# ----------------------
+# Project Runtime Logs & Data
+# ----------------------
+class_mappings.txt
+mapper_log.txt
